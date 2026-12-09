@@ -1,0 +1,6 @@
+Image            Kendall tau-b  Spearman rho
+mountain_bike           0.6867        0.8169
+mousetrap               0.3992        0.5330
+paintbrush              0.2200        0.3150
+peacock                 0.8182        0.9371
+piggy_bank              0.2460        0.3149
